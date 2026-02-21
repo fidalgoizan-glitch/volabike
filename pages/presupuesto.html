@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Volabike | Presupuesto</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="../index.html">
+        <img src="../img/logo.jpg" alt="Logotipo de Volabike" width="500" height="415">
+        <span class="brand-name">Volabike</span>
+      </a>
+
+      <nav class="nav" aria-label="Menú">
+        <a href="../index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a class="active" href="presupuesto.html" aria-current="page">Presupuesto</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="section">
+      <h2 class="sr-only">Formulario de presupuesto</h2>
+      <div class="container">
+        <h1 class="page-title">Solicitar presupuesto</h1>
+        <p class="small">Rellena el formulario y te contestamos por el canal que elijas.</p>
+
+        <div class="card mt-16">
+          <form action="enviado.html" method="get" class="form-grid" autocomplete="on">
+
+            <div class="field">
+              <label for="nombre">Nombre y apellidos</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                required
+                minlength="3"
+                maxlength="60"
+                placeholder="Nombre Apellido (opcional Apellido2)"
+                autocomplete="name"
+                pattern="^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+(?:-[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)?\s[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+(?:-[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)?(?:\s[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+(?:-[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)?)?$"
+                title="Escribe: Nombre Apellido (y opcionalmente Apellido2). Solo letras. Puedes usar guion dentro de una palabra.">
+              <p class="small">Mínimo 2 palabras y máximo 3 (sin números).</p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                maxlength="80"
+                placeholder="tucorreo@gmail.com"
+                autocomplete="email"
+                pattern="^[A-Za-z0-9._%+-]+@(?:gmail\.com|gmail\.es|hotmail\.com|hotmail\.es|outlook\.com|outlook\.es|live\.com|live\.es|icloud\.com|yahoo\.com|yahoo\.es|proton\.me|protonmail\.com)$"
+                title="Introduce un email válido con dominios comunes (gmail, hotmail, outlook, live, icloud, yahoo, protonmail).">
+            </div>
+
+            <div class="field">
+              <label for="telefono">Teléfono</label>
+              <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                required
+                autocomplete="tel"
+                placeholder="600000000"
+                inputmode="numeric"
+                pattern="^[0-9]{9}$"
+                title="Introduce un teléfono válido de 9 dígitos (solo números).">
+              <p class="small">Ejemplo: 600000000</p>
+            </div>
+
+            <div class="field">
+              <label for="provincia">Provincia</label>
+              <input
+                type="text"
+                id="provincia"
+                name="provincia"
+                required
+                minlength="2"
+                maxlength="40"
+                placeholder="Valencia, Madrid..."
+                autocomplete="address-level1"
+                pattern="^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+(?:\s[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)*$"
+                title="La provincia solo puede contener letras y espacios.">
+            </div>
+
+            <div class="field">
+              <label for="servicio">¿Qué necesitas?</label>
+              <select id="servicio" name="servicio" required>
+                <option value="" selected disabled>Selecciona</option>
+                <option value="compact-250">Range Extender Compact 250</option>
+                <option value="trail-360">Range Extender Trail 360</option>
+                <option value="enduro-500">Range Extender Enduro 500</option>
+                <option value="touring-600">Range Extender Touring 600</option>
+                <option value="compatibilidad">Confirmar compatibilidad</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="marca">Marca / modelo</label>
+              <input
+                type="text"
+                id="marca"
+                name="marca"
+                required
+                minlength="2"
+                maxlength="60"
+                placeholder="Ej.: Orbea Rise H10"
+                autocomplete="off"
+                pattern="^[A-Za-z0-9ÁÉÍÓÚÜÑáéíóúüñ\s\-\/\.]{2,60}$"
+                title="Introduce una marca/modelo válido (letras, números, espacios, guiones y /).">
+            </div>
+
+            <div class="field">
+              <label for="motor">Motor (si lo sabes)</label>
+              <input
+                type="text"
+                id="motor"
+                name="motor"
+                required
+                minlength="2"
+                maxlength="40"
+                placeholder="Ej.: Shimano EP8"
+                autocomplete="off"
+                pattern="^[A-Za-z0-9ÁÉÍÓÚÜÑáéíóúüñ\s\-\/\.]{2,40}$"
+                title="Introduce un motor válido (letras, números y espacios).">
+            </div>
+
+            <div class="field">
+              <label for="anio">Año aproximado</label>
+              <input
+                type="number"
+                id="anio"
+                name="anio"
+                required
+                min="2000"
+                max="2026"
+                placeholder="2022"
+                inputmode="numeric">
+            </div>
+
+            <div class="field">
+              <label for="presupuesto_estimado">Presupuesto estimado</label>
+              <select id="presupuesto_estimado" name="presupuesto_estimado" required>
+                <option value="" selected disabled>Selecciona</option>
+                <option value="menos-200">Menos de 200€</option>
+                <option value="200-400">200€ – 400€</option>
+                <option value="400-700">400€ – 700€</option>
+                <option value="700-1000">700€ – 1000€</option>
+                <option value="mas-1000">Más de 1000€</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="contacto_preferido">Preferencia de contacto</label>
+              <select id="contacto_preferido" name="contacto_preferido" required>
+                <option value="" selected disabled>Selecciona</option>
+                <option value="whatsapp">WhatsApp</option>
+                <option value="llamada">Llamada</option>
+                <option value="email">Email</option>
+              </select>
+              <p class="small">Te respondemos por ahí.</p>
+            </div>
+
+            <div class="field">
+              <label for="horario">Mejor horario</label>
+              <select id="horario" name="horario" required>
+                <option value="" selected disabled>Selecciona</option>
+                <option value="manana">Mañana (09:00–12:00)</option>
+                <option value="medio">Mediodía (12:00–14:30)</option>
+                <option value="tarde">Tarde (14:30–16:30)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="fecha">¿Para cuándo lo necesitas?</label>
+              <input type="date" id="fecha" name="fecha" required>
+            </div>
+
+            <div class="field field-full">
+              <label for="info">Detalles</label>
+              <textarea
+                id="info"
+                name="info"
+                required
+                minlength="20"
+                maxlength="600"
+                placeholder="Cuéntanos lo justo: qué quieres, cómo usas la bici y cualquier detalle importante."></textarea>
+              <p class="small">Mínimo 20 caracteres.</p>
+            </div>
+
+            <div class="checkbox field-full">
+              <input type="checkbox" id="privacidad" name="privacidad" required>
+              <label for="privacidad">He leído y acepto la <span class="linklike">Política de privacidad</span>.</label>
+            </div>
+
+            <div class="form-actions field-full">
+              <button class="btn primary" type="submit">Enviar</button>
+              <button class="btn" type="reset">Borrar</button>
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+
+    <!-- BLOQUE EMPRESA -->
+    <div>
+      <h2 class="footer-title">Volabike</h2>
+      <p>
+        Especialistas en Range Extenders y soluciones de autonomía para bicicletas eléctricas.
+        Instalación segura, compatibilidad verificada y asesoramiento técnico personalizado.
+      </p>
+
+      <div class="social" role="region" aria-label="Redes sociales">
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/volabike/?hl=es"
+           target="_blank"
+           rel="noopener noreferrer"
+           title="Instagram de Volabike">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor"
+              d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4c0 3.2-2.6 5.8-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2zm8.4 2H7.8C5.7 4 4 5.7 4 7.8v8.4C4 18.3 5.7 20 7.8 20h8.4c2.1 0 3.8-1.7 3.8-3.8V7.8C20 5.7 18.3 4 16.2 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-2.2a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/>
+          </svg>
+
+          <span class="sr-only">Instagram</span>
+        </a>
+
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/channel/UCOwWgBu3DgtRlf4Ii3d-t_A"
+           target="_blank"
+           rel="noopener noreferrer"
+           title="YouTube de Volabike">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor"
+              d="M21.6 7.2a3 3 0 0 0-2.1-2.1C17.6 4.6 12 4.6 12 4.6s-5.6 0-7.5.5A3 3 0 0 0 2.4 7.2 31.5 31.5 0 0 0 2 12c0 1.6.1 3.2.4 4.8a3 3 0 0 0 2.1 2.1c1.9.5 7.5.5 7.5.5s5.6 0 7.5-.5a3 3 0 0 0 2.1-2.1c.3-1.6.4-3.2.4-4.8 0-1.6-.1-3.2-.4-4.8zM10.2 15V9l6 3-6 3z"/>
+          </svg>
+
+          <span class="sr-only">YouTube</span>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/Volabike/"
+           target="_blank"
+           rel="noopener noreferrer"
+           title="Facebook de Volabike">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor"
+              d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V5c-.3 0-1.3-.1-2.6-.1-2.5 0-4.2 1.5-4.2 4.3V11H7.2v3h2.7v8h3.6z"/>
+          </svg>
+
+          <span class="sr-only">Facebook</span>
+        </a>
+
+      </div>
+
+      <p class="legal">
+        Dirección: Carrer dels Xofers, 15 · 46200 Paiporta · Valencia
+      </p>
+
+      <p class="legal">
+        Horario: Lunes a Viernes · 09:00 – 16:30
+      </p>
+
+      <p class="legal">
+        Web realizada con fines formativos.
+      </p>
+    </div>
+
+
+    <!-- BLOQUE ENLACES -->
+    <div class="card">
+      <h3 class="footer-title">Enlaces rápidos</h3>
+      <p class="small"><a href="../index.html">Inicio</a></p>
+      <p class="small"><a href="productos.html">Productos</a></p>
+      <p class="small"><a href="presupuesto.html">Presupuesto</a></p>
+      <p class="small"><a href="contacto.html">Contacto</a></p>
+
+      <br>
+
+      <h3 class="footer-title">Contacto</h3>
+      <p class="small">Email: info@volabike.com</p>
+      <p class="small">Teléfono: 722 38 66 52</p>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
